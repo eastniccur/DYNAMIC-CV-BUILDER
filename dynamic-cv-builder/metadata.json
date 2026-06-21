@@ -1,0 +1,7 @@
+{
+  "name": "Dynamic CV Builder",
+  "description": "A live-refreshing dynamic resume builder with PDF export integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
